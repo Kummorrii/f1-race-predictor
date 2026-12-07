@@ -1,26 +1,4 @@
 DriverNumber,BroadcastName,FullName,Abbreviation,TeamName,GridPosition,Position,Points,Status,Q1,Q2,Q3,Season,Round,EventName,SprintPoints,QualiPosition,QualiTimeSeconds,SprintPosition,DidFinish,Podium,Win,QualiGapSeconds,RecentAvgFinish,RecentAvgGrid,RecentAvgPoints,RecentDNFRate,RecentAvgQualiGap,TeamRecentAvgPoints,TrackHistoryAvgFinish
-43,,Franco Colapinto,COL,Alpine F1 Team,13.0,13.0,0.0,Lapped,,,,2026,20,São Paulo Grand Prix,0.0,17.0,93.327,,1,0,0,6.581999999999994,17.4,15.2,0.0,0.6,1.781400000000002,0.1,16.0
-10,,Pierre Gasly,GAS,Alpine F1 Team,15.0,14.0,0.0,Lapped,,,,2026,20,São Paulo Grand Prix,0.0,18.0,93.449,,1,0,0,6.7039999999999935,14.4,8.4,0.2,0.2,1.0674000000000006,0.1,8.2
-14,,Fernando Alonso,ALO,Aston Martin,8.0,12.0,0.0,Lapped,,,,2026,20,São Paulo Grand Prix,0.0,9.0,89.072,,1,0,0,2.326999999999998,16.6,16.4,0.8,0.4,2.6368000000000023,0.4,9.0
-18,,Lance Stroll,STR,Aston Martin,16.0,21.0,0.0,Retired,,,,2026,20,São Paulo Grand Prix,0.0,19.0,93.653,,0,0,0,6.908000000000001,18.0,19.6,0.0,0.6,3.204000000000005,0.4,14.0
-5,,Gabriel Bortoleto,BOR,Audi,19.0,16.0,0.0,Lapped,,,,2026,20,São Paulo Grand Prix,0.0,22.0,101.564,,1,0,0,14.818999999999988,15.2,15.0,0.8,0.2,2.0010000000000048,1.0,20.0
-27,,Nico Hülkenberg,HUL,Audi,4.0,10.0,1.0,Lapped,,,,2026,20,São Paulo Grand Prix,0.0,6.0,88.361,,1,0,0,1.6159999999999997,11.0,12.8,1.2,0.0,1.9120000000000033,1.0,13.666666666666666
-77,,Valtteri Bottas,BOT,Cadillac F1 Team,17.0,22.0,0.0,Did not start,,,,2026,20,São Paulo Grand Prix,0.0,20.0,93.774,,0,0,0,7.028999999999996,19.4,19.2,0.0,0.8,4.136400000000004,0.0,10.25
-11,,Sergio Pérez,PER,Cadillac F1 Team,22.0,18.0,0.0,Lapped,,,,2026,20,São Paulo Grand Prix,0.0,21.0,94.509,,1,0,0,7.763999999999996,17.0,19.0,0.0,0.0,3.534800000000007,0.0,6.5
-44,,Lewis Hamilton,HAM,Ferrari,20.0,9.0,2.0,Lapped,,,,2026,20,São Paulo Grand Prix,0.0,11.0,90.001,,1,0,0,3.2560000000000002,4.2,3.4,13.6,0.0,0.4058000000000021,14.6,7.8
-16,,Charles Leclerc,LEC,Ferrari,14.0,8.0,4.0,Finished,,,,2026,20,São Paulo Grand Prix,0.0,4.0,88.082,,1,0,0,1.336999999999989,3.2,3.0,15.6,0.0,0.34180000000000066,14.0,10.6
-87,,Oliver Bearman,BEA,Haas F1 Team,6.0,17.0,0.0,Lapped,,,,2026,20,São Paulo Grand Prix,0.0,8.0,89.13,,1,0,0,2.384999999999991,15.2,12.8,1.0,0.4,2.0398000000000054,1.0,9.0
-51,,Rafael Camara,CAM,Haas F1 Team,11.0,20.0,0.0,Lapped,,,,2026,20,São Paulo Grand Prix,0.0,13.0,91.515,,1,0,0,4.769999999999996,,,,,,0.8,
-1,,Lando Norris,NOR,McLaren,1.0,1.0,25.0,Finished,,,,2026,20,São Paulo Grand Prix,0.0,1.0,87.47,,1,1,1,0.7249999999999943,8.4,5.8,7.0,0.2,0.5660000000000025,5.9,7.4
-81,,Oscar Piastri,PIA,McLaren,10.0,6.0,8.0,Finished,,,,2026,20,São Paulo Grand Prix,0.0,12.0,90.369,,1,0,0,3.6239999999999952,8.8,6.8,4.8,0.0,0.7714000000000028,8.4,9.0
-12,,Andrea Kimi Antonelli,ANT,Mercedes,2.0,5.0,10.0,Finished,,,,2026,20,São Paulo Grand Prix,0.0,3.0,88.095,,1,0,0,1.3499999999999943,2.8,5.6,17.6,0.0,0.7722000000000009,12.7,2.0
-63,,George Russell,RUS,Mercedes,7.0,4.0,12.0,Finished,,,,2026,20,São Paulo Grand Prix,0.0,2.0,86.745,,1,0,0,0.0,8.8,7.0,7.8,0.2,0.2788000000000011,12.7,7.4
-30,,Liam Lawson,LAW,RB F1 Team,3.0,7.0,6.0,Finished,,,,2026,20,São Paulo Grand Prix,0.0,5.0,87.049,,1,0,0,0.30400000000000205,8.4,12.2,4.8,0.0,1.549000000000003,3.1,8.0
-41,,Arvid Lindblad,LIN,RB F1 Team,18.0,11.0,0.0,Lapped,,,,2026,20,São Paulo Grand Prix,0.0,14.0,91.687,,1,0,0,4.941999999999993,12.4,13.6,1.4,0.2,1.5952000000000026,3.7,
-6,,Isack Hadjar,HAD,Red Bull,5.0,3.0,15.0,Finished,,,,2026,20,São Paulo Grand Prix,0.0,7.0,87.218,,1,1,0,0.472999999999999,6.6,8.8,7.2,0.0,0.5007500000000071,15.2,8.0
-3,,Max Verstappen,VER,Red Bull,21.0,2.0,18.0,Finished,,,,2026,20,São Paulo Grand Prix,0.0,16.0,91.238,,1,1,0,4.492999999999995,1.6,3.4,23.2,0.0,0.30740000000000123,15.2,2.6
-23,,Alexander Albon,ALB,Williams,9.0,15.0,0.0,Lapped,,,,2026,20,São Paulo Grand Prix,0.0,10.0,88.918,,1,0,0,2.173000000000002,17.4,15.8,0.0,0.6,2.7818000000000014,0.1,15.75
-55,,Carlos Sainz,SAI,Williams,12.0,19.0,0.0,Lapped,,,,2026,20,São Paulo Grand Prix,0.0,15.0,91.785,,1,0,0,5.039999999999992,14.2,14.2,0.2,0.0,2.2664000000000017,0.1,8.8
 43,,Franco Colapinto,COL,Alpine F1 Team,9.0,6.0,8.0,Finished,,,,2026,21,Las Vegas Grand Prix,0.0,10.0,94.982,,1,0,0,1.0889999999999986,16.6,16.0,0.0,0.4,2.6663999999999985,0.1,14.5
 10,,Pierre Gasly,GAS,Alpine F1 Team,8.0,5.0,10.0,Finished,,,,2026,21,Las Vegas Grand Prix,0.0,9.0,94.559,,1,0,0,0.6659999999999968,13.6,10.0,0.2,0.0,2.103999999999999,0.9,14.666666666666666
 14,,Fernando Alonso,ALO,Aston Martin,18.0,19.0,0.0,Retired,,,,2026,21,Las Vegas Grand Prix,0.0,19.0,97.4,,0,0,0,3.507000000000005,14.8,13.8,0.8,0.2,2.2888000000000006,0.4,10.333333333333334
@@ -65,3 +43,25 @@ DriverNumber,BroadcastName,FullName,Abbreviation,TeamName,GridPosition,Position,
 3,,Max Verstappen,VER,Red Bull,6.0,4.0,12.0,Finished,,,,2026,22,Qatar Grand Prix,0.0,6.0,,,1,0,0,,1.6,6.0,23.2,0.0,1.021599999999998,14.5,1.25
 23,,Alexander Albon,ALB,Williams,17.0,17.0,0.0,Lapped,,,,2026,22,Qatar Grand Prix,0.0,18.0,,,1,0,0,,16.6,14.4,0.0,0.4,2.419999999999999,0.4,13.0
 55,,Carlos Sainz,SAI,Williams,16.0,15.0,0.0,Lapped,,,,2026,22,Qatar Grand Prix,0.0,17.0,,,1,0,0,,14.2,15.2,0.8,0.0,2.7259999999999964,0.4,9.0
+43,,Franco Colapinto,COL,Alpine F1 Team,13.0,11.0,0.0,Finished,,,,2026,23,Abu Dhabi Grand Prix,0.0,13.0,85.32,,1,0,0,1.36399999999999,13.6,13.4,1.6,0.2,2.6209999999999987,1.9,19.5
+10,,Pierre Gasly,GAS,Alpine F1 Team,11.0,9.0,2.0,Finished,,,,2026,23,Abu Dhabi Grand Prix,0.0,11.0,85.169,,1,0,0,1.2129999999999939,12.0,10.8,2.2,0.0,2.2635000000000005,1.9,11.6
+14,,Fernando Alonso,ALO,Aston Martin,19.0,16.0,0.0,Lapped,,,,2026,23,Abu Dhabi Grand Prix,0.0,19.0,86.513,,1,0,0,2.557000000000002,17.8,14.8,0.0,0.6,2.5027500000000025,0.0,10.0
+18,,Lance Stroll,STR,Aston Martin,20.0,18.0,0.0,Lapped,,,,2026,23,Abu Dhabi Grand Prix,0.0,20.0,86.81,,1,0,0,2.853999999999999,19.0,19.6,0.0,0.6,3.9412500000000037,0.0,11.0
+5,,Gabriel Bortoleto,BOR,Audi,16.0,20.0,0.0,Retired,,,,2026,23,Abu Dhabi Grand Prix,0.0,16.0,85.476,,0,0,0,1.519999999999996,11.8,15.8,1.0,0.0,4.9205000000000005,0.6,11.0
+27,,Nico Hülkenberg,HUL,Audi,12.0,12.0,0.0,Finished,,,,2026,23,Abu Dhabi Grand Prix,0.0,12.0,85.21,,1,0,0,1.2539999999999907,11.6,10.4,0.2,0.0,1.2744999999999997,0.6,10.666666666666666
+77,,Valtteri Bottas,BOT,Cadillac F1 Team,21.0,21.0,0.0,Retired,,,,2026,23,Abu Dhabi Grand Prix,0.0,21.0,86.851,,0,0,0,2.894999999999996,19.8,19.4,0.0,0.6,4.390750000000001,0.0,14.5
+11,,Sergio Pérez,PER,Cadillac F1 Team,22.0,19.0,0.0,Lapped,,,,2026,23,Abu Dhabi Grand Prix,0.0,22.0,86.994,,1,0,0,3.0379999999999967,18.4,19.6,0.0,0.2,4.310750000000002,0.0,10.5
+44,,Lewis Hamilton,HAM,Ferrari,6.0,6.0,8.0,Finished,,,,2026,23,Abu Dhabi Grand Prix,0.0,6.0,84.225,,1,0,0,0.26899999999999125,5.6,9.2,9.2,0.0,1.2230000000000025,8.7,8.2
+16,,Charles Leclerc,LEC,Ferrari,8.0,7.0,6.0,Finished,,,,2026,23,Abu Dhabi Grand Prix,0.0,8.0,84.39,,1,0,0,0.4339999999999975,6.2,7.6,8.2,0.0,0.6914999999999978,8.3,4.2
+87,,Oliver Bearman,BEA,Haas F1 Team,14.0,10.0,1.0,Finished,,,,2026,23,Abu Dhabi Grand Prix,0.0,14.0,85.548,,1,0,0,1.5919999999999987,16.4,13.2,0.0,0.4,5.015499999999999,0.1,12.0
+51,,Rafael Camara,CAM,Haas F1 Team,18.0,15.0,0.0,Lapped,,,,2026,23,Abu Dhabi Grand Prix,0.0,18.0,86.458,,1,0,0,2.5019999999999953,17.333333333333332,14.666666666666666,0.0,0.0,3.548499999999997,0.2,
+1,,Lando Norris,NOR,McLaren,7.0,5.0,10.0,Finished,,,,2026,23,Abu Dhabi Grand Prix,0.0,7.0,84.309,,1,0,0,0.35299999999999443,3.6,4.2,14.6,0.0,0.44849999999999923,11.7,4.4
+81,,Oscar Piastri,PIA,McLaren,5.0,2.0,18.0,Finished,,,,2026,23,Abu Dhabi Grand Prix,0.0,5.0,84.222,,1,1,0,0.26599999999999113,6.4,10.0,8.8,0.0,1.5985000000000014,11.7,6.0
+12,,Andrea Kimi Antonelli,ANT,Mercedes,2.0,3.0,15.0,Finished,,,,2026,23,Abu Dhabi Grand Prix,0.0,2.0,84.073,,1,1,0,0.11699999999999022,2.8,3.0,17.4,0.0,0.38574999999999804,13.1,15.0
+63,,George Russell,RUS,Mercedes,3.0,4.0,12.0,Finished,,,,2026,23,Abu Dhabi Grand Prix,0.0,3.0,84.16,,1,0,0,0.20399999999999352,5.8,3.6,8.8,0.0,0.1525000000000034,12.1,7.2
+30,,Liam Lawson,LAW,RB F1 Team,10.0,13.0,0.0,Finished,,,,2026,23,Abu Dhabi Grand Prix,0.0,10.0,85.053,,1,0,0,1.0969999999999942,9.2,10.2,3.2,0.0,0.8273333333333378,1.6,17.5
+41,,Arvid Lindblad,LIN,RB F1 Team,9.0,22.0,0.0,Retired,,,,2026,23,Abu Dhabi Grand Prix,0.0,9.0,84.713,,0,0,0,0.7569999999999908,16.6,10.6,0.0,0.6,1.8087500000000034,1.4,
+6,,Isack Hadjar,HAD,Red Bull,1.0,8.0,4.0,Finished,,,,2026,23,Abu Dhabi Grand Prix,0.0,1.0,83.956,,1,0,0,0.0,8.2,4.8,5.8,0.0,0.4432500000000026,12.4,17.0
+3,,Max Verstappen,VER,Red Bull,4.0,1.0,25.0,Finished,,,,2026,23,Abu Dhabi Grand Prix,0.0,4.0,84.164,,1,1,1,0.2079999999999984,2.2,7.0,19.0,0.0,1.2769999999999975,12.0,2.0
+23,,Alexander Albon,ALB,Williams,17.0,17.0,0.0,Lapped,,,,2026,23,Abu Dhabi Grand Prix,0.0,17.0,86.102,,1,0,0,2.146000000000001,16.4,14.6,0.0,0.2,2.2959999999999994,0.4,13.5
+55,,Carlos Sainz,SAI,Williams,15.0,14.0,0.0,Lapped,,,,2026,23,Abu Dhabi Grand Prix,0.0,15.0,85.801,,1,0,0,1.8449999999999989,14.4,15.8,0.8,0.0,2.8692499999999974,0.4,8.0
