@@ -119,7 +119,7 @@ DriverNumber,BroadcastName,FullName,Abbreviation,TeamName,GridPosition,Position,
 23,,Alexander Albon,ALB,Williams,11.0,8.0,4.0,Finished,,,,2026,6,Monaco Grand Prix,0.0,11.0,73.787,
 31,,Esteban Ocon,OCO,Haas F1 Team,17.0,9.0,2.0,Finished,,,,2026,6,Monaco Grand Prix,0.0,17.0,74.722,
 14,,Fernando Alonso,ALO,Aston Martin,21.0,10.0,1.0,Finished,,,,2026,6,Monaco Grand Prix,0.0,21.0,75.349,
-5,,Gabriel Bortoleto,BOR,Audi,16.0,11.0,0.0,Finished,,,,2026,6,Monaco Grand Prix,0.0,16.0,74.683,
+5,,Gabriel Bortoleto,BOR,Audi,23.0,11.0,0.0,Finished,,,,2026,6,Monaco Grand Prix,0.0,16.0,74.683,
 63,,George Russell,RUS,Mercedes,6.0,12.0,0.0,Finished,,,,2026,6,Monaco Grand Prix,0.0,6.0,72.445,
 27,,Nico Hülkenberg,HUL,Audi,13.0,13.0,0.0,Finished,,,,2026,6,Monaco Grand Prix,0.0,13.0,73.902,
 43,,Franco Colapinto,COL,Alpine F1 Team,14.0,14.0,0.0,Finished,,,,2026,6,Monaco Grand Prix,0.0,14.0,73.995,
@@ -192,7 +192,7 @@ DriverNumber,BroadcastName,FullName,Abbreviation,TeamName,GridPosition,Position,
 12,,Andrea Kimi Antonelli,ANT,Mercedes,1.0,15.0,8.0,Finished,,,,2026,9,British Grand Prix,8.0,1.0,88.111,1.0
 77,,Valtteri Bottas,BOT,Cadillac F1 Team,18.0,16.0,0.0,Finished,,,,2026,9,British Grand Prix,0.0,18.0,91.227,19.0
 55,,Carlos Sainz,SAI,Williams,14.0,17.0,0.0,Lapped,,,,2026,9,British Grand Prix,0.0,15.0,90.562,17.0
-14,,Fernando Alonso,ALO,Aston Martin,21.0,18.0,0.0,Lapped,,,,2026,9,British Grand Prix,0.0,22.0,93.025,20.0
+14,,Fernando Alonso,ALO,Aston Martin,23.0,18.0,0.0,Lapped,,,,2026,9,British Grand Prix,0.0,22.0,93.025,20.0
 18,,Lance Stroll,STR,Aston Martin,22.0,19.0,0.0,Lapped,,,,2026,9,British Grand Prix,0.0,21.0,92.863,21.0
 3,,Max Verstappen,VER,Red Bull,7.0,20.0,3.0,Retired,,,,2026,9,British Grand Prix,3.0,7.0,88.893,6.0
 23,,Alexander Albon,ALB,Williams,16.0,21.0,0.0,Retired,,,,2026,9,British Grand Prix,0.0,16.0,90.638,18.0
@@ -452,7 +452,7 @@ DriverNumber,BroadcastName,FullName,Abbreviation,TeamName,GridPosition,Position,
 27,,Nico Hülkenberg,HUL,Audi,12.0,11.0,0.0,Finished,,,,2026,21,Las Vegas Grand Prix,0.0,13.0,95.46,
 5,,Gabriel Bortoleto,BOR,Audi,13.0,12.0,0.0,Finished,,,,2026,21,Las Vegas Grand Prix,0.0,15.0,95.993,
 87,,Oliver Bearman,BEA,Haas F1 Team,22.0,13.0,0.0,Finished,,,,2026,21,Las Vegas Grand Prix,0.0,22.0,108.005,
-30,,Liam Lawson,LAW,RB F1 Team,7.0,14.0,0.0,Finished,,,,2026,21,Las Vegas Grand Prix,0.0,8.0,95.048,
+30,,Liam Lawson,LAW,RB F1 Team,23.0,14.0,0.0,Finished,,,,2026,21,Las Vegas Grand Prix,0.0,8.0,95.048,
 6,,Isack Hadjar,HAD,Red Bull,4.0,15.0,0.0,Finished,,,,2026,21,Las Vegas Grand Prix,0.0,5.0,94.592,
 51,,Rafael Camara,CAM,Haas F1 Team,15.0,16.0,0.0,Finished,,,,2026,21,Las Vegas Grand Prix,0.0,17.0,96.22,
 18,,Lance Stroll,STR,Aston Martin,21.0,17.0,0.0,Finished,,,,2026,21,Las Vegas Grand Prix,0.0,20.0,97.55,
